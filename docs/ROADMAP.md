@@ -21,7 +21,7 @@ The brief's 8 input artifacts live in the maintainer's science session (not on t
 
 ## RM8 — #13 gene interaction scores
 
-**State:** waits until the mobile and UI fixes are viewed by the maintainer
+**State:** parked
 **Owner:** lead
 
 Desk #86 closed by its default on 2026-12-24 (D2): parked until the UI work is done, then designed with the maintainer. No attribute numbers are invented meanwhile.
