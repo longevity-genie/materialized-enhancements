@@ -21,10 +21,10 @@ The brief's 8 input artifacts live in the maintainer's science session (not on t
 
 ## RM8 — #13 gene interaction scores
 
-**State:** blocked: desk #86
+**State:** waits until the mobile and UI fixes are viewed by the maintainer
 **Owner:** lead
 
-Desk #86: build now or park until the UI items land (default: park).
+Desk #86 closed by its default on 2026-12-24 (D2): parked until the UI work is done, then designed with the maintainer. No attribute numbers are invented meanwhile.
 
 ## RM9 — #17 custom builds: put the preset tables into Dolt
 
@@ -32,10 +32,3 @@ Desk #86: build now or park until the UI items land (default: park).
 **Owner:** lead
 
 Code landed 2026-11-27 (loader, "Start from a build" row, apply event; built, not viewed). The row appears only when `build_presets` / `build_preset_genes` exist in the database; `data/dolt_migrations/001_build_presets.sql` creates them with three draft presets. When they have synced: add both tables to `scripts/export_db_csv.py` and `scripts/seed_db.py` (they list tables by hand), and drop this item.
-
-## RM12 — Where pages are looked at
-
-**State:** blocked: desk #87
-**Owner:** lead
-
-Needs the maintainer. Desk #87: no page is shown on this server; visual items stay "built, not viewed" until a way of looking is named.
