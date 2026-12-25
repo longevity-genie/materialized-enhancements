@@ -20,3 +20,9 @@ Desk question "How should visual website changes be checked?" ran out its term w
 effect: option 1, the maintainer looks at the running site after each batch; every visual item stays "built, not
 viewed" until then. Rejected: a headless browser on the server, which needs a browser on the shared login node.
 Desk question #87.
+
+## D4 — This repository has no pm, so the lead holds roadmap-check and ownership-calls (2026-12-25)
+
+The kit named both duties on the lead, acting, because no seat here holds them by its role (kit decisions D406, D407).
+The lead gave each open roadmap item an ETA and named what it waits on and who rechecks. Every item here is owned by
+the lead; no ownership question is open. Rejected: asking the maintainer to seat a pm, which no open work needs.
