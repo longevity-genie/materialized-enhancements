@@ -17,13 +17,13 @@ ETA basis: Remainder waits on the maintainer: the 11 orphan STL files (keep or d
 
 ## RM7 — OpenGenes wave 4: 130 never-reviewed genes
 
-**State:** blocked: desk #93
+**State:** parked
 **Owner:** lead
-**ETA:** 2027-01-31
+**ETA:** 2027-03-31
 
-The brief's 8 input artifacts live in the maintainer's science session (not on this server), (`dolt` 2.7.7 is installed in `~/.local/bin` from the release binary, 2026-11-26). Desk #93: the maintainer supplies the files, or the wave is parked (default: parked).
+The brief's 8 input artifacts live in the maintainer's science session (not on this server), (`dolt` 2.7.7 is installed in `~/.local/bin` from the release binary, 2026-11-26). Desk question #93 closed by its default on 2026-12-26 (D5): the wave is parked.
 
-ETA basis: Waits on the maintainer's answer to desk #93; the lead rechecks it at the first wake of each day. If it stays unanswered the wave is parked (the default).
+ETA basis: Parked until the maintainer puts the 8 input files into the repo (or names another way); the lead asks again when the roadmap's UI items have been viewed, at the first wake of each month.
 
 ## RM8 — #13 gene interaction scores
 

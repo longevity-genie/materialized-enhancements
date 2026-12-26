@@ -26,3 +26,10 @@ Desk question #87.
 The kit named both duties on the lead, acting, because no seat here holds them by its role (kit decisions D406, D407).
 The lead gave each open roadmap item an ETA and named what it waits on and who rechecks. Every item here is owned by
 the lead; no ownership question is open. Rejected: asking the maintainer to seat a pm, which no open work needs.
+
+## D5 — The wave-4 gene data is parked (2026-12-26)
+
+Desk question #93 (where the brief's input files are, and how to get dolt) ran out its term with no answer, so its
+stated default took effect: option 3, park the wave until the roadmap's UI items are done. Rejected: the maintainer
+supplying the files now, and the lead rebuilding the triage from the OpenGenes tables, which costs weeks and may not
+match the split the brief already reviewed.
