@@ -33,3 +33,10 @@ Desk question #93 (where the brief's input files are, and how to get dolt) ran o
 stated default took effect: option 3, park the wave until the roadmap's UI items are done. Rejected: the maintainer
 supplying the files now, and the lead rebuilding the triage from the OpenGenes tables, which costs weeks and may not
 match the split the brief already reviewed.
+
+## D6 — The class-preset tables stay out of Dolt for now (2026-12-27)
+
+Desk question #95 (apply the preset SQL in Dolt, or give the lead write access) ran out its term with no answer, so its
+stated default took effect: nothing changes and the site shows no preset row. The code stays in place and shows the row
+once the tables exist. Rejected: a Dolt write credential on the shared cluster machine, and the maintainer applying the
+SQL now.

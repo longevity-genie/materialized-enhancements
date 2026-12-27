@@ -37,10 +37,10 @@ ETA basis: Parked until the maintainer has viewed the mobile and UI fixes (RM2-R
 
 ## RM9 — #17 custom builds: put the preset tables into Dolt
 
-**State:** blocked: desk #95
+**State:** parked
 **Owner:** lead
-**ETA:** 2027-01-31
+**ETA:** 2027-03-31
 
 Code landed 2026-11-27 (loader, "Start from a build" row, apply event; built, not viewed). The row appears only when `build_presets` / `build_preset_genes` exist in the database; `data/dolt_migrations/001_build_presets.sql` creates them with three draft presets. When they have synced: add both tables to `scripts/export_db_csv.py` and `scripts/seed_db.py` (they list tables by hand), and drop this item.
 
-ETA basis: Waits on the maintainer's answer to desk #95 (apply the Dolt migration or give write access); the lead rechecks it at the first wake of each day.
+Desk question #95 closed by its default on 2026-12-27 (D6): nothing changes, the site shows no preset row. ETA basis: parked until the maintainer applies the SQL file in Dolt or gives the lead write access; the lead asks again at the first wake of each month.
